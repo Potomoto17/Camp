@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="sl" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poletni Nogometni Kamp</title>
+    <meta name="description" content="Poletni Nogometni Kamp 2026">
+    <meta name="google-site-verification" content="2IyiuJT2olVxc-R4BGb4AMVJr365WeC1APDqLtLKoCg" />
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="antialiased bg-slate-50 text-foreground">
+
+    <!-- HERO SECTION -->
+    <section id="domov"
+        class="relative min-h-[95vh] flex flex-col items-center justify-center overflow-hidden bg-[#002855] pt-32 pb-5">
+
+        <!-- NAVIGATION BAR -->
+        <nav id="navbar"
+            class="fixed top-0 left-0 right-0 z-50 h-24 flex items-center justify-between px-6 bg-white/100 backdrop-blur-sm shadow-md transition-transform duration-300 ease-in-out translate-y-0">
+            <!-- LEVA STRAN: LOGOTIP -->
+            <div class="flex flex-1 justify-start h-full py-1">
+                <a href="#domov" class="relative block h-full aspect-square">
+                    <img src="images/logo.jpg" alt="TT17 Logo" class="object-contain h-full relative" />
+                </a>
+            </div>
+
+            <!-- SREDINA -->
+            <div
+                class="hidden md:flex absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 gap-8 font-bold text-xl text-[#002855]">
+                <a href="#domov" class="hover:text-red-600 transition-colors">Domov</a>
+                <a href="#o-kampu" class="hover:text-red-600 transition-colors">O kampu</a>
+            </div>
+
+            <!-- DESNA STRAN: Gumb Prijava -->
+            <div class="flex flex-1 justify-end">
+                <!-- Gumb za Desktop -->
+                <a href="#prijava"
+                    class="hidden md:inline-flex text-red-600 font-bold hover:text-red-700 transition-colors text-xl uppercase tracking-wide">
+                    Prijava
+                </a>
+
+                <!-- Gumb za Mobile -->
+                <a href="#prijava"
+                    class="md:hidden text-sm font-bold text-red-600 border-2 border-red-600 px-4 py-1.5 rounded-full">
+                    Prijava
+                </a>
+            </div>
+        </nav>
+
+        <!-- OKRASNA OZADJA (Blobs) -->
+        <div
+            class="absolute top-40 right-20 w-[600px] h-[600px] bg-red-600/30 rounded-full blur-[120px] translate-x-1/3 -translate-y-1/3 z-0">
+        </div>
+        <div
+            class="absolute bottom-20 left-20 w-[600px] h-[600px] bg-blue-500/30 rounded-full blur-[120px] -translate-x-1/3 translate-y-1/3 z-0">
+        </div>
+
+        <!-- VSEBINA -->
+        <div
+            class="container relative z-10 px-4 md:px-6 flex flex-col items-center text-center mt-12 max-w-7xl mx-auto">
+
+            <!-- LOGOTIP -->
+            <div class="mb-8 w-64 h-64 md:w-64 md:h-64 relative drop-shadow-2xl">
+                <img src="images/logo.jpg" alt="TT17 Logo"
+                    class="object-contain w-full h-full rounded-2xl shadow-lg border-2 border-white/20" />
+            </div>
+
+            <h1 class="text-5xl md:text-8xl font-extrabold tracking-tight uppercase mb-8 drop-shadow-lg">
+                <span class="text-white block">Poletni</span>
+                <span class="text-red-600 block my-2">Nogometni Kamp</span>
+                <span class="text-white block">2026</span>
+            </h1>
+
+
+            <div class="flex flex-col sm:flex-row gap-6 justify-center w-full md:w-auto mb-20">
+                <a href="#prijava"
+                    class="inline-flex items-center justify-center whitespace-nowrap bg-red-700 hover:bg-red-800 text-white text-xl font-bold py-8 px-12 rounded-full uppercase tracking-wider shadow-lg shadow-red-900/50 h-auto transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50">
+                    Prijavi otroka zdaj
+                </a>
+
+                <a href="#o-kampu"
+                    class="inline-flex items-center justify-center whitespace-nowrap border-2 border-white/30 text-white hover:bg-white/10 hover:text-white text-xl font-bold py-8 px-12 rounded-full bg-transparent uppercase tracking-wider h-auto transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50">
+                    Izvedi več
+                </a>
+            </div>
+
+            <div
+                class="flex flex-wrap items-center justify-center gap-8 md:gap-16 text-white/90 font-medium uppercase tracking-wide">
+                <div class="flex items-center gap-3">
+                    <i data-lucide="calendar-days" class="w-8 h-8 text-red-500"></i>
+                    <span class="text-lg">17. - 20. junij</span>
+                </div>
+                <div class="flex items-center gap-3">
+                    <i data-lucide="map-pin" class="w-8 h-8 text-red-500"></i>
+                    <span class="text-lg">Mežica</span>
+                </div>
+                <div class="flex items-center gap-3">
+                    <i data-lucide="dribbble" class="w-8 h-8 text-red-500"></i>
+                    <span class="text-lg">2013 - 2019</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- UVOD / VIZIJA KAMPA SECTION -->
+    <section id="vizija" class="py-24 bg-white relative overflow-hidden text-center border-b border-slate-100">
+        <div
+            class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-blue-100/50 blur-[120px] rounded-full z-0 pointer-events-none">
+        </div>
+
+        <div class="container mx-auto px-4 md:px-6 max-w-4xl relative z-10">
+            <h2 class="text-xl md:text-2xl font-bold text-red-600 mb-6 uppercase tracking-widest">
+                Več kot kamp.
+            </h2>
+
+            <div class="space-y-6 text-lg md:text-xl text-slate-700 leading-relaxed font-medium">
+                <p>
+                    <span class="font-bold text-[#002855]">Vsak otrok začne z žogo in sanjami.</span> Igrišče, kjer
+                    naredi prve korake. Trenerja, ki verjame vanj. Trenutek, ko postane <span
+                        class="text-red-600 font-bold">več kot igra</span>.
+                </p>
+                <p>
+                    <span class="font-extrabold text-[#002855]">TT17 nogometni kamp</span> - projekt, ustvarjen iz
+                    profesionalne poti in želje, da mladim nogometašem ponudimo nekaj, česar tukaj še ni bilo.
+                </p>
+                <div class="py-6 my-8 border-y border-dashed border-slate-200">
+                    <p class="text-2xl md:text-3xl font-bold text-[#002855]">
+                        Nogometni kamp za mlade, ki hočejo <span class="text-red-600">več kot le trening</span>.
+                    </p>
+                </div>
+                <p>
+                    Kamp je namenjen mladim igralcem, ki želijo razvijati svoje nogometno znanje, samozavest in ljubezen
+                    do igre v spodbudnem in varnem okolju.
+                </p>
+                <div class="mt-12 p-8 bg-[#002855]/5 rounded-3xl relative max-w-3xl mx-auto">
+                    <i data-lucide="quote"
+                        class="absolute -top-4 -left-4 w-10 h-10 text-red-500/20 fill-red-500/20"></i>
+                    <p class="italic text-slate-700 text-lg md:text-xl">
+                        Za starše, ki verjamejo, da nogomet ni samo rezultat, ampak tudi vzgoja, disciplina, nova
+                        prijateljstva in nepozabni nogometni spomini.
+                    </p>
+                    <i data-lucide="quote"
+                        class="absolute -bottom-4 -right-4 w-10 h-10 text-red-500/20 fill-red-500/20 rotate-180"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRENER SECTION -->
+    <section id="trener" class="py-24 bg-slate-50 overflow-hidden">
+        <div class="container mx-auto px-4 md:px-6 max-w-7xl">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
+
+                <!-- LEVA STRAN: SLIKA -->
+                <div class="relative group">
+                    <!-- Okrasni okvir zadaj -->
+                    <div
+                        class="absolute inset-0 bg-blue-300 rounded-3xl rotate-6 opacity-20 transition-transform group-hover:rotate-3 duration-500">
+                    </div>
+                    <div
+                        class="absolute inset-0 bg-[#002855] rounded-3xl -rotate-6 opacity-10 transition-transform group-hover:-rotate-3 duration-500">
+                    </div>
+
+                    <!-- Glavna slika -->
+                    <div
+                        class="relative rounded-2xl overflow-hidden shadow-2xl border-4 border-white aspect-[3/4] lg:aspect-square">
+                        <img src="images/tada.png" alt="Tadej Trdina - Glavni Trener"
+                            class="object-cover object-top w-full h-full absolute inset-0 text-transparent" />
+
+                        <!-- Badge spodaj -->
+                        <div
+                            class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/90 to-transparent p-6 text-white">
+                            <p class="font-bold text-xl">Tadej Trdina</p>
+                            <p class="text-red-400 text-sm uppercase tracking-wider font-semibold">Glavni Trener &
+                                Organizator</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DESNA STRAN: VSEBINA -->
+                <div class="flex flex-col space-y-8">
+                    <div>
+                        <div
+                            class="inline-flex items-center rounded-full border border-red-200 bg-red-50 px-3 py-1 text-sm font-medium text-red-600 mb-4">
+                            <i data-lucide="star" class="mr-1 h-3 w-3 fill-red-600"></i>
+                            Profesionalne izkušnje
+                        </div>
+                        <h2 class="text-3xl md:text-5xl font-extrabold tracking-tight text-slate-900 mb-4">
+                            Učite se od <span class="text-red-600">profesionalca</span>
+                        </h2>
+                        <p class="text-lg text-slate-600 leading-relaxed">
+                            Tadej Trdina ni le trener, ampak nekdanji vrhunski napadalec z bogatimi mednarodnimi
+                            izkušnjami.
+                            Svojo kariero je gradil v Avstriji, kjer je pustil neizbrisen pečat v <span
+                                class="font-bold text-slate-900">Bundesligi</span>.
+                        </p>
+                    </div>
+
+                    <!-- Grid dosežkov -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+
+                        <div
+                            class="flex items-start gap-4 p-4 rounded-xl bg-white border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                            <div class="bg-blue-100 p-3 rounded-lg flex-shrink-0">
+                                <i data-lucide="trophy" class="w-6 h-6 text-[#002855]"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900">Wolfsberger AC</h3>
+                                <p class="text-sm text-slate-500">Dolgoletni član avstrijske Bundeslige in ljubljenec
+                                    navijačev.</p>
+                            </div>
+                        </div>
+
+                        <div
+                            class="flex items-start gap-4 p-4 rounded-xl bg-white border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                            <div class="bg-red-100 p-3 rounded-lg flex-shrink-0">
+                                <i data-lucide="star" class="w-6 h-6 text-red-600"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900">Europa League</h3>
+                                <p class="text-sm text-slate-500">Neprecenljive izkušnje z igranjem na najvišjem
+                                    evropskem nivoju.</p>
+                            </div>
+                        </div>
+
+                        <div
+                            class="flex items-start gap-4 p-4 rounded-xl bg-white border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                            <div class="bg-yellow-100 p-3 rounded-lg flex-shrink-0">
+                                <i data-lucide="target" class="w-6 h-6 text-yellow-700"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900">Vrhunski Napadalec</h3>
+                                <p class="text-sm text-slate-500">Znan po svojem "nosu za gol", kar zdaj prenaša na
+                                    mlade upe.</p>
+                            </div>
+                        </div>
+
+                        <div
+                            class="flex items-start gap-4 p-4 rounded-xl bg-white border border-slate-100 shadow-sm hover:shadow-md transition-shadow">
+                            <div class="bg-green-100 p-3 rounded-lg flex-shrink-0">
+                                <i data-lucide="medal" class="w-6 h-6 text-green-700"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-slate-900">Lokalni Heroj</h3>
+                                <p class="text-sm text-slate-500">Korošec, ki se je vrnil domov, da bi vrnil znanje v
+                                    lokalno okolje.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <p class="text-slate-500 italic border-l-4 border-red-600 pl-4 py-2 bg-white rounded-r-lg">
+                        "Moj cilj je, da otrokom pokažem, kaj pomeni biti profesionalec – ne le na igrišču, ampak tudi v
+                        odnosu do soigralcev in športa."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OSTALI TRENERJI SECTION -->
+    <section id="ostali-trenerji" class="py-24 bg-white overflow-hidden border-t border-slate-100">
+        <div class="container mx-auto px-4 md:px-6 max-w-7xl">
+
+            <!-- NASLOV SEKCIJE -->
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-extrabold text-[#002855] mb-4 uppercase">
+                    Naša <span class="text-red-600">Ekipa</span> Trenerjev
+                </h2>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+                    Kampu se bodo pridružili tudi drugi izkušeni trenerji, ki bodo poskrbeli za strokovno vodenje in
+                    individualen napredek vsakega posameznika.
+                </p>
+            </div>
+
+            <!-- GRID TRENERJEV -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center">
+
+                <!-- TRENER 1: Sandi Čoralić -->
+                <div
+                    class="group relative bg-slate-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all border border-slate-200">
+                    <div class="aspect-[4/3] relative overflow-hidden">
+                        <!-- Uporabimo sliko Sandi.jpg ali fallback če ta slika ne obstaja še na disku (uporabnik jo bo zagotovil naknadno/jo je že) -->
+                        <img src="images/Sandi.jpg" alt="Sandi Čoralić"
+                            class="w-full h-full absolute inset-0 object-cover group-hover:scale-105 transition-transform duration-500 object-top text-transparent bg-slate-200" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-[#002855] via-transparent to-transparent opacity-90">
+                        </div>
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h3 class="text-xl font-bold">Sandi Čoralić</h3>
+                            <p class="text-sm text-slate-300">Trener</p>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col h-full">
+                        <div
+                            class="flex items-center gap-2 mb-3 text-red-600 font-bold text-[11px] sm:text-xs uppercase tracking-tight">
+                            <i data-lucide="shield" class="w-4 h-4 flex-shrink-0"></i>
+                            FC Pohronie, Olimpija, Rudar, Brinje, Fužinar
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Slovenski reprezentant od U15 do U19. Danes uspešen trener, ki z izkušnjami iz slovenske in
+                            slovaške prve lige verjame v mlade ter jih spodbuja, da postanejo samozavestnejši na igrišču
+                            in izven njega.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- TRENER 2: Klemen Ofič -->
+                <div
+                    class="group relative bg-slate-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all border border-slate-200">
+                    <div class="aspect-[4/3] relative overflow-hidden">
+                        <img src="images/Klemen_blurred.png" alt="Klemen Ofič"
+                            class="w-full h-full absolute inset-0 object-cover group-hover:scale-105 transition-transform duration-500 object-top text-transparent bg-slate-200" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-[#002855] via-transparent to-transparent opacity-90">
+                        </div>
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h3 class="text-xl font-bold">Klemen Ofič</h3>
+                            <p class="text-sm text-slate-300">Trener</p>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col h-full">
+                        <div
+                            class="flex items-center gap-2 mb-3 text-red-600 font-bold text-[11px] sm:text-xs uppercase tracking-tight">
+                            <i data-lucide="shield" class="w-4 h-4 flex-shrink-0"></i>
+                            Korotan, Fužinar, Ruden
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Trener mlajših selekcij pri Fužinarju, ki združuje sodoben pristop k razvoju mladih
+                            nogometašev, energijo in jasno razumevanje igre. Pri treningih daje poudarek na pravilne
+                            osnove, pregled nad igro in razvoj mladih.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- TRENER 3: Tilen Marčič -->
+                <div
+                    class="group relative bg-slate-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all border border-slate-200">
+                    <div class="aspect-[4/3] relative overflow-hidden">
+                        <img src="images/tilen.jpg" alt="Tilen Marčič"
+                            class="w-full h-full absolute inset-0 object-cover group-hover:scale-105 transition-transform duration-500 object-top text-transparent bg-slate-200" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-[#002855] via-transparent to-transparent opacity-90">
+                        </div>
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h3 class="text-xl font-bold">Tilen Marčič</h3>
+                            <p class="text-sm text-slate-300">Trener vratarjev</p>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col h-full">
+                        <div
+                            class="flex items-center gap-2 mb-3 text-red-600 font-bold text-[11px] sm:text-xs uppercase tracking-tight">
+                            <i data-lucide="shield" class="w-4 h-4 flex-shrink-0"></i>
+                            Korotan, Fužinar
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Vratar, ki ve, kaj pomeni odgovornost zadnjega igralca in kako ostati miren v najtežjih
+                            trenutkih. Z izkušnjami iz članskega nogometa razume pritisk, kako sprejemati prave
+                            odločitve in pomen prave miselnosti na igrišču.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- TRENER 4: Mitja Petrej -->
+                <div
+                    class="group relative bg-slate-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all border border-slate-200">
+                    <div class="aspect-[4/3] relative overflow-hidden">
+                        <img src="images/mitja.png" alt="Mitja Petrej"
+                            class="w-full h-full absolute inset-0 object-cover group-hover:scale-105 transition-transform duration-500 object-top text-transparent bg-slate-200" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-[#002855] via-transparent to-transparent opacity-90">
+                        </div>
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h3 class="text-xl font-bold">Mitja Petrej</h3>
+                            <p class="text-sm text-slate-300">Trener</p>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col h-full">
+                        <div
+                            class="flex items-center gap-2 mb-3 text-red-600 font-bold text-[11px] sm:text-xs uppercase tracking-tight">
+                            <i data-lucide="shield" class="w-4 h-4 flex-shrink-0"></i>
+                            Maribor U19, Korotan, Fužinar, Grenzland, Lavamund
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Oče male punčke in trener pri NK Akumulator, ki razume, kako pomembni so prvi koraki v
+                            nogometu. Izkušnje iz mladinskih lig in članskega nogometa z veseljem prenaša na otroke.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- TRENER 5: Luka Džambas -->
+                <div
+                    class="group relative bg-slate-50 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all border border-slate-200">
+                    <div class="aspect-[4/3] relative overflow-hidden">
+                        <img src="images/Luka.png" alt="Luka Džambas"
+                            class="w-full h-full absolute inset-0 object-cover group-hover:scale-105 transition-transform duration-500 object-top text-transparent bg-slate-200" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-[#002855] via-transparent to-transparent opacity-90">
+                        </div>
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h3 class="text-xl font-bold">Luka Džambas</h3>
+                            <p class="text-sm text-slate-300">Trener</p>
+                        </div>
+                    </div>
+                    <div class="p-6 flex flex-col h-full">
+                        <div
+                            class="flex items-center gap-2 mb-3 text-red-600 font-bold text-[11px] sm:text-xs uppercase tracking-tight">
+                            <i data-lucide="shield" class="w-4 h-4 flex-shrink-0"></i>
+                            Fužinar
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Luka je svojo trenersko pot začel pri NK Fužinar Ravne, danes pa deluje v NK Rudar Velenje,
+                            kjer razvija mlade igralce z energijo, ki je nalezljiva. Njegova prednost? Mladost, ki
+                            prinaša zagon in ambicioznost, ki dviguje meje. Verjame, da pozitivna energija ustvarja
+                            okolje, kjer otroci najhitreje napredujejo.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- O KAMPU -->
+    <section id="o-kampu" class="py-24 bg-white">
+        <div class="container mx-auto px-4 md:px-6">
+
+            <!-- NASLOV SEKCIJE -->
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-extrabold text-[#002855] mb-4 uppercase">
+                    4 Dnevi <span class="text-red-600">NEPOZABNIH SPOMINOV</span>
+                </h2>
+                <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+                    Od srede do sobote bomo živeli in dihali nogomet.
+                    Pripravili smo popolno ravnovesje med treningi, zabavo in druženjem.
+                </p>
+            </div>
+
+            <!-- GLAVNA VSEBINA (GRID) -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 mb-24 items-start max-w-6xl mx-auto">
+
+                <!-- 1. LEVI STOLPEC: URNIK (Timeline) -->
+                <div
+                    class="bg-white border text-left border-slate-100 shadow-xl rounded-3xl p-10 flex flex-col justify-start items-start h-full min-h-[400px]">
+                    <div class="flex items-center gap-4 mb-8">
+                        <div
+                            class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center shrink-0 shadow-inner">
+                            <i data-lucide="calendar-clock" class="w-8 h-8 text-[#002855]"></i>
+                        </div>
+                        <h3 class="text-3xl font-extrabold text-[#002855]">Spored</h3>
+                    </div>
+
+                    <p class="text-slate-700 font-medium mb-6 text-lg">
+                        Treningi potekajo od srede do sobote med <span class="font-bold text-red-600">15:00 in
+                            19:00</span>. Program je zasnovan tako, da otroci skozi raznolike in dinamične treninge
+                        razvijajo gibalne sposobnosti, koordinacijo ter nogometno tehniko, hkrati pa uživajo v igri in
+                        ekipnem vzdušju.
+                    </p>
+
+                    <p class="text-slate-700 font-bold mb-3 text-lg">V treninge vključujemo:</p>
+                    <ul class="text-slate-700 leading-relaxed text-lg space-y-4 font-medium w-full mb-6">
+                        <li class="flex items-start gap-4 p-3 rounded-xl hover:bg-slate-50 transition-colors">
+                            <div class="bg-blue-50 p-1.5 rounded-full shrink-0 mt-0.5">
+                                <i data-lucide="check" class="w-5 h-5 text-blue-600"></i>
+                            </div>
+                            <span class="pt-1">Šolo teka</span>
+                        </li>
+                        <li class="flex items-start gap-4 p-3 rounded-xl hover:bg-slate-50 transition-colors">
+                            <div class="bg-blue-50 p-1.5 rounded-full shrink-0 mt-0.5">
+                                <i data-lucide="check" class="w-5 h-5 text-blue-600"></i>
+                            </div>
+                            <span class="pt-1">Razvoj koordinacije in motorike</span>
+                        </li>
+                        <li class="flex items-start gap-4 p-3 rounded-xl hover:bg-slate-50 transition-colors">
+                            <div class="bg-blue-50 p-1.5 rounded-full shrink-0 mt-0.5">
+                                <i data-lucide="check" class="w-5 h-5 text-blue-600"></i>
+                            </div>
+                            <span class="pt-1">Tehnične nogometne elemente</span>
+                        </li>
+                        <li class="flex items-start gap-4 p-3 rounded-xl hover:bg-slate-50 transition-colors">
+                            <div class="bg-blue-50 p-1.5 rounded-full shrink-0 mt-0.5">
+                                <i data-lucide="check" class="w-5 h-5 text-blue-600"></i>
+                            </div>
+                            <span class="pt-1">Situacijske vaje in igro</span>
+                        </li>
+                    </ul>
+
+                    <p class="text-slate-700 font-medium mb-6 text-lg">
+                        Naš cilj je, da otroci napredujejo, pridobijo samozavest na igrišču in predvsem uživajo v
+                        nogometu.
+                    </p>
+
+                    <div class="bg-blue-50 border border-blue-100 p-4 rounded-xl mb-6 w-full flex items-start gap-4">
+                        <i data-lucide="utensils" class="w-6 h-6 text-blue-600 shrink-0 mt-0.5"></i>
+                        <p class="text-slate-700 text-sm md:text-base font-medium">
+                            Po treningu ob <span class="font-bold">18:30 sledi skupinska večerja</span>, kjer se igralci
+                            družijo in skupaj zaključijo dan v sproščenem vzdušju.
+                        </p>
+                    </div>
+
+                    <p
+                        class="text-sm md:text-base font-bold text-red-600 bg-red-50 px-4 py-3 rounded-xl w-full text-center uppercase tracking-wider mt-auto border border-red-100">
+                        Treningi so prilagojeni starosti in znanju otrok.
+                    </p>
+                </div>
+
+                <!-- 2. DESNI STOLPEC: INFO BOX -->
+                <div
+                    class="bg-white border text-left border-slate-100 shadow-xl rounded-3xl p-10 flex flex-col justify-start items-start h-full min-h-[400px]">
+                    <div class="flex items-center gap-4 mb-8">
+                        <div
+                            class="w-16 h-16 bg-green-100 rounded-2xl flex items-center justify-center shrink-0 shadow-inner">
+                            <i data-lucide="package" class="w-8 h-8 text-green-600"></i>
+                        </div>
+                        <h3 class="text-3xl font-extrabold text-[#002855]">Paket vključuje:</h3>
+                    </div>
+
+                    <p class="text-slate-700 font-medium mb-6 text-lg">
+                        V sklopu 4-dnevnega kampa poskrbimo za vse, kar mlad nogometaš potrebuje za popolno izkušnjo:
+                    </p>
+
+                    <ul class="text-slate-700 leading-relaxed text-lg space-y-4 font-medium w-full mb-6">
+                        <li class="flex items-start gap-4 p-3 rounded-xl hover:bg-slate-50 transition-colors">
+                            <div class="bg-green-50 p-1.5 rounded-full shrink-0 mt-0.5">
+                                <i data-lucide="check" class="w-5 h-5 text-green-600"></i>
+                            </div>
+                            <span class="pt-1">Treningi pod vodstvom vrhunskih trenerjev</span>
+                        </li>
+                        <li class="flex items-start gap-4 p-3 rounded-xl hover:bg-slate-50 transition-colors">
+                            <div class="bg-green-50 p-1.5 rounded-full shrink-0 mt-0.5">
+                                <i data-lucide="check" class="w-5 h-5 text-green-600"></i>
+                            </div>
+                            <span class="pt-1">Majica TT17 Kamp</span>
+                        </li>
+                        <li class="flex items-start gap-4 p-3 rounded-xl hover:bg-slate-50 transition-colors">
+                            <div class="bg-green-50 p-1.5 rounded-full shrink-0 mt-0.5">
+                                <i data-lucide="check" class="w-5 h-5 text-green-600"></i>
+                            </div>
+                            <span class="pt-1">Topla hrana</span>
+                        </li>
+                        <li class="flex items-start gap-4 p-3 rounded-xl hover:bg-slate-50 transition-colors">
+                            <div class="bg-green-50 p-1.5 rounded-full shrink-0 mt-0.5">
+                                <i data-lucide="check" class="w-5 h-5 text-green-600"></i>
+                            </div>
+                            <span class="pt-1">Pijača</span>
+                        </li>
+                    </ul>
+
+                    <div
+                        class="bg-green-50 border border-green-100 p-4 rounded-xl mb-6 w-full flex items-start gap-4 mt-auto">
+                        <i data-lucide="info" class="w-6 h-6 text-green-600 shrink-0 mt-0.5"></i>
+                        <p class="text-slate-700 text-sm md:text-base font-medium">
+                            Skrbimo za to, da so otroci na kampu <span class="font-bold">varni, siti in hidrirani</span>
+                            skozi ves dan.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- POSEBNI GOSTJE -->
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-extrabold text-[#002855] uppercase mb-4">
+                    Posebni <span class="text-red-600">Gostje</span> Kampa
+                </h2>
+                <p class="text-slate-600">
+                    Treniraj z najboljšimi! Obiskali nas bodo vrhunski športniki.
+                </p>
+            </div>
+
+            <!-- Centriran grid za goste -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-5xl mx-auto justify-center">
+
+                <!-- GOST 1: Anže Verbovšek -->
+                <div
+                    class="group relative bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all border border-slate-100">
+                    <div class="aspect-[4/3] relative overflow-hidden">
+                        <img src="images/Anze.jpg" alt="Anže Verbovšek"
+                            class="w-full h-full absolute inset-0 object-cover group-hover:scale-105 transition-transform duration-500 object-top text-transparent" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-[#002855] via-transparent to-transparent opacity-90">
+                        </div>
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h3 class="text-xl font-bold">Anže Verbovšek</h3>
+                            <p class="text-sm text-slate-300">Kondicijski Trener</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-3 text-red-600 font-bold text-sm uppercase">
+                            <i data-lucide="footprints" class="w-4 h-4"></i> Atletika
+                        </div>
+                        <p class="text-slate-600 text-sm">
+                            Državni prvak na 100 m U23 in državni podprvak na 200 m U23. Vrhunski atlet in tekač, ki bo
+                            poskrbel za motoriko, hitrost in pravilno tehniko teka mladih
+                            nogometašev.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- GOST 2: Erik -->
+                <div
+                    class="group relative bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all border-2 border-red-600">
+                    <div class="absolute top-4 right-4 z-20">
+                        <span
+                            class="bg-red-600 text-white text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wider shadow-lg">
+                            Novi gost
+                        </span>
+                    </div>
+                    <div class="aspect-[4/3] relative overflow-hidden">
+                        <img src="images/Erik.jpg" alt="Erik Kojzek"
+                            class="w-full h-full absolute inset-0 object-cover group-hover:scale-105 transition-transform duration-500 object-top text-transparent" />
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-[#002855] via-transparent to-transparent opacity-90">
+                        </div>
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <h3 class="text-xl font-bold">Erik Kojzek</h3>
+                            <p class="text-sm text-slate-300">Profesionalni nogometaš</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-3 text-red-600 font-bold text-sm uppercase">
+                            <i data-lucide="footprints" class="w-4 h-4"></i> Nogomet
+                        </div>
+                        <p class="text-slate-600 text-sm">
+                            Igralec avstrijskega prvoligaša WAC in avstrijski reprezentant, ki pa ni pozabil, od kod
+                            prihaja.
+                            Erik bo z otroki delil svoje izkušnje in znanje, ki ga je pridobil v tujini.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- GOST 3: Kmalu znan -->
+                <div
+                    class="group relative bg-slate-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-all border-2 border-dashed border-slate-300 flex flex-col items-center justify-center p-8 text-center min-h-[350px]">
+                    <div class="w-20 h-20 bg-slate-200 rounded-full flex items-center justify-center mb-6">
+                        <i data-lucide="user-plus" class="w-10 h-10 text-slate-400"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-600 mb-2">Več gostov bo znanih kmalu!</h3>
+                    <p class="text-slate-500">
+                        Pripravljamo še nekaj odličnih presenečenj. Spremljajte nas!
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- PRIJAVNI OBRAZEC ZAPRT -->
+    <section id="prijava" class="py-24 bg-[#002855] px-4 relative overflow-hidden">
+        <!-- Okrasni krogi -->
+        <div
+            class="absolute top-0 right-0 w-[500px] h-[500px] bg-white/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2">
+        </div>
+        <div
+            class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-red-600/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2">
+        </div>
+
+        <div class="container max-w-4xl mx-auto relative z-10 text-center">
+            <div class="mb-12">
+                <div class="inline-flex items-center justify-center p-4 bg-red-500/20 rounded-full mb-6">
+                    <i data-lucide="lock" class="w-12 h-12 text-red-500"></i>
+                </div>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-6 uppercase">
+                    Kamp je <span class="text-red-600">Poln</span>
+                </h2>
+                
+                <div class="bg-white/10 border border-white/20 rounded-3xl p-8 md:p-12 backdrop-blur-md shadow-2xl">
+                    <p class="text-xl md:text-2xl text-white font-medium mb-4">
+                        Prijave so zaprte.
+                    </p>
+                    <p class="text-blue-200 text-lg md:text-xl mb-8 leading-relaxed">
+                        Hvala za izjemen odziv! Vsa mesta so trenutno zasedena. 
+                        V primeru sprostitve dodatnih mest vas prosimo, da spremljate naša družbena omrežja.
+                    </p>
+                    
+                    <!-- Social Media Links -->
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                        <a href="https://www.instagram.com/tt17academy/" target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 bg-gradient-to-tr from-purple-600 to-pink-500 hover:from-purple-500 hover:to-pink-400 text-white rounded-xl font-bold transition-all transform hover:scale-105 shadow-lg gap-3">
+                            <i data-lucide="instagram" class="w-6 h-6"></i>
+                            Instagram
+                        </a>
+                        
+                        <a href="https://www.facebook.com/profile.php?id=100063524229683" target="_blank" rel="noopener noreferrer"
+                            class="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 bg-[#1877F2] hover:bg-[#166FE5] text-white rounded-xl font-bold transition-all transform hover:scale-105 shadow-lg gap-3">
+                            <i data-lucide="facebook" class="w-6 h-6"></i>
+                            Facebook
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPONZORJI -->
+    <section id="sponzorji" class="py-16 bg-gradient-to-b from-[#002855] via-[#003870] to-[#001f40] overflow-hidden">
+        <div class="container mx-auto px-4 md:px-6 text-center">
+            <h2 class="text-3xl md:text-5xl font-extrabold text-white uppercase mb-8">
+                <span class="text-red-600">Sponzorji</span>
+            </h2>
+            <div class="flex flex-wrap items-center justify-center gap-8 md:gap-12">
+                <div class="w-48 md:w-64 transition-transform hover:scale-105 duration-300">
+                    <img src="images/HerkulLogo.png" alt="Herkul Logo"
+                        class="w-full h-auto object-contain drop-shadow-md" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-[#001f40] text-blue-200 py-8 text-center px-4 border-t border-white/10">
+        <div class="container mx-auto">
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <img src="images/Jan.jpg" alt="Jan Potočnik"
+                    class="w-30 h-30 rounded-full object-cover border-2 border-white/20 shadow-md" />
+                <div class="text-center sm:text-left">
+                    <p class="text-sm font-medium tracking-wide">
+                        Developed by <a href="https://www.linkedin.com/in/jan-potočnik-0068aa271/" target="_blank"
+                            rel="noopener noreferrer"
+                            class="text-white font-bold hover:text-red-400 transition-colors">Jan
+                            Potočnik</a>
+                    </p>
+                    <p class="text-sm mt-1">
+                        Contact at: <a href="mailto:jan.potocnik27@gmail.com"
+                            class="text-red-400 hover:text-red-300 transition-colors font-semibold">jan.potocnik27@gmail.com</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script for Navbar logic and Lucide icons -->
+    <script>
+        // Initialize Lucide icons immediately and with fallback
+        if (typeof lucide !== 'undefined') {
+            lucide.createIcons();
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            // Re-initialize lucide icons after DOM is fully loaded
+            if (typeof lucide !== 'undefined') {
+                setTimeout(() => {
+                    lucide.createIcons();
+                }, 100);
+            }
+
+            // Navbar scroll logic
+            const navbar = document.getElementById("navbar");
+            let lastScrollY = window.scrollY;
+
+            window.addEventListener("scroll", () => {
+                const currentScrollY = window.scrollY;
+                if (currentScrollY > lastScrollY && currentScrollY > 50) {
+                    // scrolling down
+                    navbar.classList.add("-translate-y-full");
+                    navbar.classList.remove("translate-y-0");
+                } else {
+                    // scrolling up or at top
+                    navbar.classList.remove("-translate-y-full");
+                    navbar.classList.add("translate-y-0");
+                }
+                lastScrollY = currentScrollY;
+            });
+        });
+    </script>
+</body>
+
+</html>
